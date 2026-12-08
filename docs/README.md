@@ -127,7 +127,7 @@ Funders of this research include: The Danish Ministry of Transport, the EU Horiz
 
 
 ## Can I add my own bike network software to BikeNetKit?
-Yes! BikeNetKit is a collaborative effort - we encourage you to reach out to us to discuss integrating your tool, code, or repository. We just ask your software to follow some minimum quality standards like good open-source practices, see *Advanced answer* below.
+Yes! BikeNetKit is a collaborative effort - we encourage you to join forces. Reach out to us to discuss integrating your tool, code, or repository. We just ask your software to follow some minimum quality standards like good open-source practices, see *Advanced answer* below.
 
 <details>
 <summary><i>Advanced answer for planners & experts</i></summary>
